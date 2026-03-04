@@ -1,0 +1,7 @@
+Transaction_ID,Order_Date,Customer_Name,Region,Sales,Quantity,Discount
+TXN-1,2024-01-15,Alice,North,150.50,5,0.1
+TXN-2,2024-02-20,Bob,South,,4,0.0
+TXN-3,2024-03-05,Charlie,East,200.00,-2,0.2
+TXN-4,2024-04-10,David,West,50.25,1,0.0
+TXN-1,2024-01-15,Alice,North,150.50,5,0.1
+TXN-5,2024-05-12,Eve,North,,3,0.5
